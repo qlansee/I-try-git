@@ -1,0 +1,88 @@
+
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;700;800&display=swap');
+
+ * {
+    margin: 0;
+    padding: 0;
+  }
+
+body {
+    font-family: 'Poppins', sans-serif;
+    font-weight: 400;
+    color: #fff;
+}
+
+ a {
+     text-decoration: none;
+  }
+
+  img {
+    max-width: 100%;
+  }
+
+  .wrapper {
+    background: #000000;
+    background: linear-gradient(180deg,rgba(0, 0, 0, 1) 0%, rgba(26, 14, 1, 1) 100%);
+    width: 100%;
+  }
+  
+  .container {
+  max-width: 3300px;
+  margin: 0 auto;
+  padding: 30px;
+  }
+
+  header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    font-family: 'Poppins', sans-serif;
+    font-weight: 500;
+    padding: 40px 0;
+  }
+
+  .logo {
+      font-size: 29px;
+      font-weight: 800;
+  }
+
+
+header nav {
+  flex: 1;
+  display: flex;
+  justify-content: flex-end; /* вот это прижмёт вправо */
+}
+
+  header nav ul {
+    list-style: none;
+    display: flex;
+    justify-content: flex-end;
+    gap: 1px;
+  }
+
+  header nav ul li {
+    display: inline-block;
+    
+  }
+
+  header nav ul li a {
+    color: #fff;
+    margin: 50px;
+
+  }
+
+ header nav ul li a {
+  color: #fff;
+  background: transparent;              /* без фона */
+  padding: 9px 17px;
+  border-radius: 10px;
+  border: 2px solid transparent;        /* невидимая рамка */
+  transition: all 0.4s ease;
+}
+
+ header nav ul li a:hover {
+  background: #FA9021;                  /* фон при наведении */
+  color: #fff;                          /* тёмный текст при наведении */
+  border: 2px solid #fff;            /* опционально: обводка того же цвета */
+  box-shadow: 0 4px 10px rgba(250, 144, 33, 0.4); /* лёгкая тень */
+}
